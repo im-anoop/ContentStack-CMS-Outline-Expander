@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Contentstack Outline Expander",
+  "version": "0.5.0",
+  "description": "Expand nested branches in the Contentstack entry Outline.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Contentstack Outline Expander",
+    "default_popup": "popup.html"
+  }
+}
